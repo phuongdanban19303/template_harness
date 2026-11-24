@@ -1,0 +1,352 @@
+{
+  "main": {
+    "id": "7ece0eb1c0b3bc16",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae67a6762bc9fb44",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ff7ea696a8fb540",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_MOC"
+            }
+          },
+          {
+            "id": "b73097e10e143980",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_MOC"
+            }
+          },
+          {
+            "id": "56d3dbf13e522d2e",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "8981d824d40e6ffe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_MOC"
+            }
+          },
+          {
+            "id": "01297a4e53db5bd2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Design/ADR-001-Chon-Database-PostgreSQL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ADR-001-Chon-Database-PostgreSQL"
+            }
+          },
+          {
+            "id": "59ec46e6ab529db3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_MOC"
+            }
+          },
+          {
+            "id": "edfebac7211e8906",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Design/ADR-001-Chon-Database-PostgreSQL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ADR-001-Chon-Database-PostgreSQL"
+            }
+          },
+          {
+            "id": "689f707af11795dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Requirements/US-001-Dang-nhap-Google.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "US-001-Dang-nhap-Google"
+            }
+          },
+          {
+            "id": "22645e331c3841bc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Design/ADR-001-Chon-Database-PostgreSQL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ADR-001-Chon-Database-PostgreSQL"
+            }
+          },
+          {
+            "id": "4b45f4c9177c6f02",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_MOC"
+            }
+          },
+          {
+            "id": "45dceaf742e3c73c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "3efb93f1c4391945",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Requirements/US-002-Dat-Lich-Kham.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "US-002-Dat-Lich-Kham"
+            }
+          }
+        ],
+        "currentTab": 11
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "51d29cf7bd8ff99e",
+    "type": "split",
+    "children": [
+      {
+        "id": "991ed6677103a1b3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e9153e518b198e3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0eeaf0e7c577a0cf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "70f73ddf19e746a3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c0bfa620b3c4c4c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "4906d9d4031c0b21",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aa558cfca65080e9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "235ec167a8d6af72",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3059d1a2226be693",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "47ef78e1eb1ea18f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "de0a2adfa141c3bd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "3efb93f1c4391945",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "01-Requirements/US-002-Dat-Lich-Kham.md",
+    "05-Testing/TR-001-Test-Auth-Service.md",
+    "01-Requirements/US-001-Dang-nhap-Google.md",
+    "03-Specs/SPEC-001-Auth-Service.md",
+    "_MOC.md",
+    "02-Design/ADR-001-Chon-Database-PostgreSQL.md",
+    "99-Templates/T_Feature_Spec.md",
+    "99-Templates/T_ADR.md",
+    "US-001-Dang-nhap-Google.md",
+    "99-Templates/T_Meeting_Note.md",
+    "US-xxx.md",
+    "ADR-001-Chon-Database-PostgreSQL.md"
+  ]
+}
