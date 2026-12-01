@@ -1,0 +1,12 @@
+{
+  "name": "ai-driven-project-template",
+  "version": "1.0.0",
+  "description": "Khung cau truc du an chuan 3 tang dung IDE AI (AGENTS.md + .agent/skills + docs Vault + src/tests). Thay ten du an va cai dat dependencies theo tung du an moi.",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "start": "node src/app.js"
+  },
+  "keywords": ["ai-driven", "spec-first", "tdd", "template"],
+  "license": "ISC"
+}

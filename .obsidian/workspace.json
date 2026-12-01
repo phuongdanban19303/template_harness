@@ -25,14 +25,10 @@
             "id": "4dc5c1f4807e58ff",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CapstoneVault/99-Templates/T_Feature_Spec.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "T_Feature_Spec"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
@@ -205,8 +201,14 @@
   },
   "active": "4dc5c1f4807e58ff",
   "lastOpenFiles": [
-    "CapstoneVault/99-Templates/T_ADR.md",
+    "CapstoneVault/04-Development/Lab33-Memory-Subagent-Notes.md",
+    "src/taskService.js",
+    "tests/task.test.js",
+    "CapstoneVault/03-Specs/SPEC-003-Complete-Task.md",
+    "M3-Agent-Harness/M3-Lab-3.2-Skills-Theo-SDLC.md",
+    "M3-Agent-Harness/M3-00-Ly-Thuyet-Tong-Quan.md",
     "CapstoneVault/99-Templates/T_Feature_Spec.md",
+    "CapstoneVault/99-Templates/T_ADR.md",
     "CapstoneVault/99-Templates/T_Meeting_Note.md",
     "US-xxx.md",
     "CapstoneVault/99-Templates/T_Test_Report.md"

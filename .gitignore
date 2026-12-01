@@ -1,0 +1,21 @@
+# ==============================================================================
+# TÀI LIỆU NÀY LÀ GÌ?
+# File `.gitignore` của Git.
+# TÁC DỤNG:
+# Chặn các file bí mật (.env), thư mục cài đặt nặng (node_modules) và file tạm/log
+# không bị đẩy lên Git repository, bảo vệ an toàn API key & giữ repo gọn nhẹ.
+# ==============================================================================
+
+# Thư mục thư viện cài từ npm (rất nặng, chỉ cần giữ package.json)
+node_modules/
+
+# File chứa thông tin mật (DB password, API key) - TUYỆT ĐỐI không đẩy lên Git
+.env
+.env.local
+.env.*.local
+
+# File log vận hành và file tạm hệ thống
+logs/
+*.log
+.DS_Store
+Thumbs.db
